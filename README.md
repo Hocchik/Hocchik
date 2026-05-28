@@ -26,8 +26,7 @@ const joseph = {
   role      : "Full Stack Developer",
   stack     : ["TypeScript", "React", "Node.js", "Flutter", "C++", "Python"],
   currently : "Building DeporCanchas & LumiGames 🎮",
-  interests : ["Web Apps", "Mobile Dev", "Game Dev", "Open Source"],
-  funFact   : "Mi avatar es Pikachu con sombrero de bruja 🎩⚡"
+  interests : ["Web Apps", "Mobile Dev", "Game Dev", "Open Source"]
 };
 ```
 
