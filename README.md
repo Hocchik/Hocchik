@@ -132,13 +132,3 @@ Triqui con IA en Prolog + Python. Lógica declarativa aplicada a juegos.
 </div>
 
 ---
-
-<div align="center">
-
-```
-⚡ "Code, ship, repeat." ⚡
-```
-
-![Profile views](https://komarev.com/ghpvc/?username=Hocchik&color=4ade80&style=flat-square&label=profile+views)
-
-</div>
