@@ -125,9 +125,9 @@ Triqui con IA en Prolog + Python. Lógica declarativa aplicada a juegos.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://linkedin.com/in/joseph-hocchik)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=4ade80)](https://hocchik.dev)
-[![Gmail](https://img.shields.io/badge/Gmail-0f172a?style=for-the-badge&logo=gmail&logoColor=f87171)](mailto:hocchik@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/joseph-gonzales-22b366373/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=4ade80)](https://mi-portafolio-delta-nine.vercel.app/es)
+[![Gmail](https://img.shields.io/badge/Gmail-0f172a?style=for-the-badge&logo=gmail&logoColor=f87171)](mailto:hocchi2005@gmail.com)
 
 </div>
 
